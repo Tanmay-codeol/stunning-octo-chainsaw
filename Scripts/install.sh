@@ -8,13 +8,7 @@
 cat <<"EOF"
 
 -------------------------------------------------
-        .
-       / \         _       _  _      ___  ___
-      /^  \      _| |_    | || |_  _|   \| __|
-     /  _  \    |_   _|   | __ | || | |) | _|
-    /  | | ~\     |_|     |_||_|\_, |___/|___|
-   /.-'   '-.\                  |__/
-
+TANMAY TERMINATOR -- THE RICE STEALER 
 -------------------------------------------------
 
 EOF
@@ -339,7 +333,7 @@ if [ $flg_Install -eq 1 ] ||
         print_log -warn "Please reboot the system to apply new changes."
     fi
 
-    print_log -stat "HyDE" "It is not recommended to use newly installed or upgraded HyDE without rebooting the system. Do you want to reboot the system? (y/N)"
+    print_log -stat "HyDE" "It is not recommended to use newly installed or upgraded terminator rice  without rebooting the system. Do you want to reboot the system? (y/N)"
     read -r answer
 
     if [[ "$answer" == [Yy] ]]; then

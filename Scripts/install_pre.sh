@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #|---/ /+-------------------------------------+---/ /|#
 #|--/ /-| Script to apply pre install configs |--/ /-|#
-#|-/ /--| Prasanth Rangan                     |-/ /--|#
+#|-/ /--| TANMAY TERMINATOR   |-/ /--|#
 #|/ /---+-------------------------------------+/ /---|#
 
 scrDir=$(dirname "$(realpath "$0")")
